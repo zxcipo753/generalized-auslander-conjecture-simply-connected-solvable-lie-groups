@@ -53,7 +53,7 @@ of a central quotient. On a suitable orbit these directions can be removed
 by a free unipotent action. The remaining proper action is available only
 for a commutator subgroup. We prove a strict cohomological dimension
 bound for the full discrete semisimple image from this smaller action.
-The same estimate gives virtual polycyclicity for crystallographic
+The same estimate recovers virtual polycyclicity for crystallographic
 actions on contractible real affine algebraic manifolds with a point
 fixed by a maximal reductive subgroup.
 \end{abstract}
@@ -120,9 +120,14 @@ is virtually polycyclic. In particular this holds for the action on
 $G_0/H$ when $H$ is algebraic and contains a maximal reductive subgroup.
 \end{algthm}
 
-This answers the fixed-point question of Dekimpe and
-Petrosyan~\cite[Questions 1 and 2]{DP} in the stated affine setting and
-gives the homogeneous-space assertion of Tomanov~\cite[Conjecture 2]{To16}.
+In the smooth pure-dimensional affine setting this conclusion already follows from
+the real acyclicity criterion of \cite[\S 1.7]{PWpoly}. We give a direct proof here
+to exhibit the compact-fiber argument and to contrast it with the arbitrary-period
+reduction below.
+
+This recovers the answer to the fixed-point question of Dekimpe and
+Petrosyan~\cite[Question 1]{DP} in the affine setting and \cite[Question 2]{DP} for
+algebraic stabilizers, and implies the homogeneous-space assertion of Tomanov~\cite[Conjecture 2]{To16}.
 The rank-one results of \cite[Theorem 3.1(a)]{DP} and
 \cite[Theorem 1.2]{To16} assume real rank at most one for the relevant
 simple groups. The algebraic theorem permits arbitrary ranks. The stabilizer inside
@@ -166,16 +171,21 @@ Our earlier papers treat affine space~\cite{PW} and polynomial
 automorphisms of uniformly bounded degree~\cite{PWpoly}. The latter
 setting includes NIL-affine actions. The obstruction above explains why
 a polynomial argument on the whole target cannot simply be applied in
-the solvable case. We use a regular action only on a fiber and justify
+the solvable case. The examples obstruct a common chart; each of the displayed
+groups separately admits affine coordinates. We use a regular action only on a fiber and justify
 properness there by compact corrections in the original action.
 
 Chapters~\ref{ch:2}--\ref{ch:12} and parts of
-Chapters~\ref{ch:13}--\ref{ch:14} adapt the dimension argument of
-\cite{PW}, retaining substantial portions of its exposition.
-We give the proofs here, including the quantitative estimates of
-\S\S\ref{sec:5.6}, \ref{sec:6.1}, \ref{sec:6.5} and \ref{sec:11.6}
-and the induction with a commutator lift. Neither companion paper is
-used as a premise. Chapter~\ref{ch:14} records the classical background.
+Chapters~\ref{ch:13}--\ref{ch:14} reuse the dimension argument and
+substantial exposition of \cite{PW} and \cite{PWpoly}. Those papers
+already give the estimate when the full group acts and select
+projections using normal subgroups. The second Clifford bound,
+maximal-minor estimate and forward-growth control are in \cite{PW}. Here
+we give the details, refine the bookkeeping in \S\S\ref{sec:6.5} and
+\ref{sec:11.6}, and adapt the induction in \S\S\ref{sec:13.3}--\ref{sec:13.5}
+to a proper lift of the commutator subgroup alone. Both applications are
+proved without assuming either companion theorem. Chapter~\ref{ch:14}
+records the classical background.
 
 \begingroup
 \small
@@ -449,8 +459,10 @@ $\mathrm{Aut}(\mathfrak n)$ is algebraic and a maximal reductive subgroup can be
 automorphisms. Thus this kernel of periods is virtually polycyclic. It has a characteristic
 polycyclic subgroup of finite index, by intersecting the finitely many subgroups of the index of
 a polycyclic one in a finitely generated group. The remaining extension is finite-by-finitely
-generated abelian, hence virtually polycyclic by centralizing its finite kernel. Lifting gives
-the result in this case.
+generated abelian, hence virtually polycyclic by centralizing its finite kernel.
+For the Hirsch-length assertion, the compact aspherical fiber gives
+$h(\ker\tau)=n$ after passage to finite index, and the period lattice
+has rank $a$. Lifting gives the result in this case.
 
 For a nondiscrete period group the fiber argument breaks down. We give a single proof valid for
 all period images. We will bound the dimension of the semisimple image of the \emph{whole
@@ -5837,7 +5849,7 @@ G.~D.~Mostow,
 \bibitem{PW}
 Q.~Peng and P.~Wu,
 The Auslander conjecture in all dimensions via semisimple projection dimension bounds,
-preprint (2026), \href{https://doi.org/10.5281/zenodo.25774978}{doi:10.5281/zenodo.25774978}.
+preprint (2026), \href{https://doi.org/10.5281/zenodo.25777095}{doi:10.5281/zenodo.25777095}.
 
 \bibitem{PWpoly}
 Q.~Peng and P.~Wu,
