@@ -1,0 +1,28 @@
+{
+  "title": "Virtual Polycyclicity of Affine Crystallographic Actions on Simply Connected Solvable Lie Groups",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Let S be a connected simply connected solvable real Lie group. We prove that every subgroup of its affine group acting properly discontinuously and cocompactly on S is virtually polycyclic of Hirsch length equal to the dimension of S. The periods in the quotient by the nilradical may be dense. We retain the translations of the fiber functions in a finite-dimensional representation and identify the zero-period directions of a central quotient. On a suitable orbit these directions can be removed by a free unipotent action. We obtain a strict cohomological dimension bound for the full discrete semisimple image from a proper action of a lift of its commutator subgroup. The same estimate gives virtual polycyclicity for crystallographic actions on contractible real affine algebraic manifolds with a point fixed by a maximal reductive subgroup.",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485",
+      "affiliations": []
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669",
+      "affiliations": []
+    }
+  ],
+  "publication_date": "2026-12-30",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "Auslander conjecture",
+    "affine crystallographic groups",
+    "solvable Lie groups",
+    "virtual polycyclicity",
+    "cohomological dimension"
+  ]
+}
