@@ -2,7 +2,7 @@
   "title": "Virtual Polycyclicity of Affine Crystallographic Actions on Simply Connected Solvable Lie Groups",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "Let S be a connected simply connected solvable real Lie group. We prove that every subgroup of its affine group acting properly discontinuously and cocompactly on S is virtually polycyclic of Hirsch length equal to the dimension of S. The periods in the quotient by the nilradical may be dense. We retain the translations of the fiber functions in a finite-dimensional representation and identify the zero-period directions of a central quotient. On a suitable orbit these directions can be removed by a free unipotent action. We obtain a strict cohomological dimension bound for the full discrete semisimple image from a proper action of a lift of its commutator subgroup. The same estimate gives virtual polycyclicity for crystallographic actions on contractible real affine algebraic manifolds with a point fixed by a maximal reductive subgroup.",
+  "description": "Let S be a connected simply connected solvable real Lie group. We prove that every subgroup of its affine group acting properly discontinuously and cocompactly on S is virtually polycyclic of Hirsch length equal to the dimension of S. The periods in the quotient by the nilradical may be dense. We retain the translations of the fiber functions in a finite-dimensional representation and identify the zero-period directions of a central quotient. On a suitable orbit these directions can be removed by a free unipotent action. We obtain a strict cohomological dimension bound for the full discrete semisimple image from a proper action of a lift of its commutator subgroup. The same estimate gives virtual polycyclicity for crystallographic actions on contractible real affine algebraic manifolds with a point fixed by a maximal reductive subgroup. The Stage-1 Lean formalization covers the reduced powers lemma and selected auxiliary results from Sections A and B, leaving the main theorems outside its scope.",
   "creators": [
     {
       "name": "Peng, Qian",
@@ -16,7 +16,7 @@
     }
   ],
   "publication_date": "2026-12-30",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "language": "eng",
   "keywords": [
     "Auslander conjecture",
@@ -24,5 +24,25 @@
     "solvable Lie groups",
     "virtual polycyclicity",
     "cohomological dimension"
+  ],
+  "license": "cc-by-4.0",
+  "contributors": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485",
+      "type": "ContactPerson"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25777276",
+      "relation": "isVersionOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/zxcipo753/generalized-auslander-conjecture-simply-connected-solvable-lie-groups",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
   ]
 }

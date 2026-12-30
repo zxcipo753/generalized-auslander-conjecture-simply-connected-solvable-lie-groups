@@ -10,10 +10,13 @@ authors:
   - family-names: Wu
     given-names: Peiwei
     orcid: "https://orcid.org/0009-0008-3096-1669"
-version: "1.0.1"
+version: "1.0.2"
 date-released: "2026-12-30"
+repository-code: "https://github.com/zxcipo753/generalized-auslander-conjecture-simply-connected-solvable-lie-groups"
+license: CC-BY-4.0
+doi: "10.5281/zenodo.25777276"
 preferred-citation:
-  type: article
+  type: unpublished
   title: "Virtual Polycyclicity of Affine Crystallographic Actions on Simply Connected Solvable Lie Groups"
   authors:
     - family-names: Peng
@@ -25,3 +28,4 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0008-3096-1669"
   year: 2026
   month: 12
+  doi: "10.5281/zenodo.25777276"
