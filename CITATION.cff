@@ -1,4 +1,4 @@
-cff-version: 1.2.0
+cff-version: "1.2.0"
 message: "Please cite the accompanying preprint when using these calculations."
 type: software
 title: "Virtual Polycyclicity of Affine Crystallographic Actions on Simply Connected Solvable Lie Groups"
@@ -10,11 +10,14 @@ authors:
   - family-names: Wu
     given-names: Peiwei
     orcid: "https://orcid.org/0009-0008-3096-1669"
-version: "1.0.2"
+version: "1.1.0"
 date-released: "2026-12-30"
 repository-code: "https://github.com/zxcipo753/generalized-auslander-conjecture-simply-connected-solvable-lie-groups"
 license: CC-BY-4.0
-doi: "10.5281/zenodo.25777276"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25777276"
+    description: "Zenodo concept DOI for all versions of the preprint"
 preferred-citation:
   type: unpublished
   title: "Virtual Polycyclicity of Affine Crystallographic Actions on Simply Connected Solvable Lie Groups"
@@ -26,6 +29,11 @@ preferred-citation:
     - family-names: Wu
       given-names: Peiwei
       orcid: "https://orcid.org/0009-0008-3096-1669"
+  version: "1.1.0"
   year: 2026
-  month: 12
-  doi: "10.5281/zenodo.25777276"
+  date-released: "2026-12-30"
+  notes: "First released December 30, 2026; revised January 1, 2027."
+  identifiers:
+    - type: doi
+      value: "10.5281/zenodo.25777276"
+      description: "Zenodo concept DOI for all versions of the preprint"

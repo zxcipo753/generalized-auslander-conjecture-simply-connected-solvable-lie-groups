@@ -1,64 +1,44 @@
 # Virtual Polycyclicity of Affine Crystallographic Actions on Simply Connected Solvable Lie Groups
 
 Qian Peng and Peiwei Wu  
-December 30, 2026 · v1.0.2 · [Zenodo concept DOI](https://doi.org/10.5281/zenodo.25777276)
+Version 1.1.0 · December 30, 2026 (revised January 1, 2027) · [Zenodo concept DOI](https://doi.org/10.5281/zenodo.25777276)
 
-Every group acting properly discontinuously and cocompactly by affine
-transformations of a connected simply connected solvable real Lie group
-$S$ is virtually polycyclic of Hirsch length $\dim S$. Finite stabilizers
-are allowed.
+Every crystallographic subgroup of the affine group of a connected,
+simply connected solvable real Lie group $S$ is virtually polycyclic
+of Hirsch length $\dim S$. The action may have finite stabilizers,
+and its periods modulo the nilradical may be dense.
 
-[The paper](main.pdf) treats arbitrary period images in the quotient
-by the nilradical. When the periods are dense, the period kernel need
-not act cocompactly on a fiber. Section B constructs a free vertical
-action and passes to a unipotent homogeneous space. The dimension
-theorem in Section A.1 bounds the full discrete semisimple image even
-when only its commutator subgroup lifts to the reduced space.
-Chapters 1–14 give the dimension proof, including the induction in
-Sections 13.3–13.5.
+The [manuscript](main.tex) proves a dimension bound for a discrete
+semisimple image even when only a Zariski dense normal subgroup has
+a proper lift. Section A applies the bound to actions with a reductive
+fixed point. Section B develops the argument for arbitrary periods.
+Chapters 1–13 prove the bound, with the structural prerequisites in
+Chapter 14.
 
-## Reproduction
+Section B.9 gives a real analytic conjugacy of the whole action to an
+affine action on a simply connected nilpotent group. Every isomorphism
+between two such crystallographic groups is realized by a real analytic
+conjugacy. Section B.10 removes simple connectivity from the virtual
+polycyclicity assertion. For a connected solvable group the Hirsch
+length is $\dim S-\operatorname{rank}_{\mathbb Z}\pi_1(S)$.
 
-The [LaTeX source](main.tex) includes the bibliography. The
-[finite checks](verify.py) use the standard library of Python 3.8 or later.
+## Finite checks
 
-```sh
-SOURCE_DATE_EPOCH=0 tectonic --only-cached -Z deterministic-mode main.tex
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
-python3 -IB -W error verify.py
-```
-
-The program tests the dense-period examples, nonnormal coset formulas,
-Clifford identities, maximal minors and a summability estimate. With
-the source present it also checks the equation labels and references.
-The finite tests do not establish the geometric or infinite-group arguments.
-
-## Lean 4 companion
-
-The separate archive `Solvable-lean4-stage1-v102.tar.gz` contains the
-Stage-1 proofs for Lean 4.35.0. Lemma 4.2 (`Solvable.reducedPowers`)
-is the sole numbered result proved in full. Selected arguments from
-Sections A and B are formalized under the hypotheses listed in
-`SCOPE.md`. The main, algebraic and dimension theorems remain outside
-the formalization.
-
-With the archive beside this source tree, run these commands from the
-directory containing `main.tex`. Use a fresh directory and have XZ Utils
-on the search path.
+The [verification program](verify.py) uses the standard library of
+Python 3.8 or later. From this directory the command is
 
 ```sh
-mkdir ../stage1
-tar -xzf ../Solvable-lean4-stage1-v102.tar.gz -C ../stage1
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
-python3 -IB -W error ../stage1/check_bundle.py main.tex
-python3 -IB -W error ../stage1/scope_check.py main.tex
+python3 -I -B -W error verify.py
 ```
 
-These commands check archived evidence and compare the statement index
-with the manuscript. Kernel checks are recorded in the archive.
+The program runs exact tests of the examples, permutation comparisons,
+Clifford identities, maximal minors, normalization bounds, junction sums
+and weight calculations. With the source present it also checks formulas,
+tables, TeX delimiters, labels, references and bibliography keys.
+The general proofs are independent of these finite checks.
 
 ## Author contributions and use of AI
 
-Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript and the Lean 4 formalization scope, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, Lean 4 formalization, verification scripting, and manuscript drafting.
+Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
 
 Correspondence to [Qian Peng](mailto:qianpeng@student.unimelb.edu.au).

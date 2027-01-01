@@ -2,21 +2,19 @@
   "title": "Virtual Polycyclicity of Affine Crystallographic Actions on Simply Connected Solvable Lie Groups",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "Let S be a connected simply connected solvable real Lie group. We prove that every subgroup of its affine group acting properly discontinuously and cocompactly on S is virtually polycyclic of Hirsch length equal to the dimension of S. The periods in the quotient by the nilradical may be dense. We retain the translations of the fiber functions in a finite-dimensional representation and identify the zero-period directions of a central quotient. On a suitable orbit these directions can be removed by a free unipotent action. We obtain a strict cohomological dimension bound for the full discrete semisimple image from a proper action of a lift of its commutator subgroup. The same estimate gives virtual polycyclicity for crystallographic actions on contractible real affine algebraic manifolds with a point fixed by a maximal reductive subgroup. The Stage-1 Lean formalization covers the reduced powers lemma and selected auxiliary results from Sections A and B, leaving the main theorems outside its scope.",
+  "description": "First released on 2026-12-30 (v1 DOI: 10.5281/zenodo.25777277). The 2027-01-01 revision adds the dimension bound for lifted Zariski-dense normal subgroups, real analytic NIL-affine conjugacy and realization of isomorphisms, and the Hirsch-length formula for connected solvable Lie groups. Every crystallographic subgroup of the affine group of a connected simply connected solvable real Lie group S is virtually polycyclic of Hirsch length dim S. Finite stabilizers and dense periods modulo the nilradical are allowed. The full action is real analytically conjugate to an affine action on a simply connected nilpotent Lie group. Isomorphisms between such crystallographic groups are realized by analytic conjugacies. The proof represents translations of fiber functions and bounds the cohomological dimension of a discrete semisimple image using a proper lift of a Zariski dense normal subgroup. For connected solvable groups, passage to the universal cover gives virtual polycyclicity with Hirsch length equal to the dimension minus the rank of the fundamental group. We also prove virtual polycyclicity for crystallographic actions on smooth contractible real affine algebraic manifolds under a reductive fixed-point hypothesis.",
   "creators": [
     {
       "name": "Peng, Qian",
-      "orcid": "0009-0009-2486-2485",
-      "affiliations": []
+      "orcid": "0009-0009-2486-2485"
     },
     {
       "name": "Wu, Peiwei",
-      "orcid": "0009-0008-3096-1669",
-      "affiliations": []
+      "orcid": "0009-0008-3096-1669"
     }
   ],
   "publication_date": "2026-12-30",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "language": "eng",
   "keywords": [
     "Auslander conjecture",
@@ -29,19 +27,19 @@
   "contributors": [
     {
       "name": "Peng, Qian",
-      "orcid": "0009-0009-2486-2485",
-      "type": "ContactPerson"
+      "type": "ContactPerson",
+      "orcid": "0009-0009-2486-2485"
     }
   ],
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.25777276",
-      "relation": "isVersionOf",
+      "identifier": "10.5281/zenodo.25778088",
+      "relation": "isNewVersionOf",
       "scheme": "doi"
     },
     {
       "identifier": "https://github.com/zxcipo753/generalized-auslander-conjecture-simply-connected-solvable-lie-groups",
-      "relation": "isSupplementTo",
+      "relation": "isSupplementedBy",
       "scheme": "url"
     }
   ]
